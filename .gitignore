@@ -20,3 +20,6 @@ Thumbs.db
 
 # Generated cleaned datasets
 data/processed/
+
+data/
+app_backup.py
